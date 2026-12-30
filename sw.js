@@ -1,5 +1,5 @@
 const VERSION=2,STAMP='2026-12-30-pwa-2',CACHE='live-factory-new-'+STAMP;
-const CORE=['./','./index.html','./manifest.webmanifest','./icon-512.png','./icon-192.png'];
+const CORE=['./','./index.html','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('message',e=>{if(e.data&&e.data.type==='SKIP_WAITING')self.skipWaiting()});
