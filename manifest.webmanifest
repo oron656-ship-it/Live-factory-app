@@ -1,0 +1,20 @@
+{
+ "name": "המפעל החי החדש",
+ "short_name": "מפעל חי חדש",
+ "lang": "he",
+ "dir": "rtl",
+ "display": "standalone",
+ "orientation": "landscape",
+ "background_color": "#0e1622",
+ "theme_color": "#0e1622",
+ "start_url": ".",
+ "scope": ".",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any maskable"
+  }
+ ]
+}

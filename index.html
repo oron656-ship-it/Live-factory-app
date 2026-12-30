@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0e1622"><meta name="app-version" content="1"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./icon.svg">
+<title>LIVE-FACTORY — בנייה חופשית, יועצים ורכיבים</title>
+<style>*{box-sizing:border-box}html,body{width:100%;height:100%}body{color:#e8eef6;background:#0e1622;margin:0;font-family:system-ui;position:fixed;inset:0;overflow:hidden}#rotator,#rotator *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}#rotator input:not([type=checkbox]):not([type=radio]):not([type=color]):not([type=file]):not([readonly]),#rotator textarea,#rotator [contenteditable=true]{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}button{touch-action:manipulation}#panel,#settingsDrawer,#kb{touch-action:pan-y}#rotator{background:#0e1622;width:100dvw;height:100dvh;position:fixed;inset:0;overflow:hidden}#app{position:absolute;inset:0}#view{touch-action:none;width:100%;height:100%;display:block;position:absolute;inset:0}#warn{z-index:25;bottom:calc(6px + env(safe-area-inset-bottom));white-space:nowrap;text-overflow:ellipsis;pointer-events:none;color:#fff;text-align:center;background:#14532deb;border-radius:999px;max-width:min(92%,720px);padding:4px 10px;font-size:12px;font-weight:700;position:absolute;left:50%;overflow:hidden;transform:translate(-50%)}@media (orientation:portrait){#rotator{transform-origin:0 0;width:100dvh;height:100dvw;top:0;left:0;transform:translate(100dvw)rotate(90deg)}}#topbar{z-index:30;top:calc(6px + env(safe-area-inset-top));inset-inline:calc(6px + env(safe-area-inset-left)) calc(6px + env(safe-area-inset-right));pointer-events:none;align-items:center;gap:6px;display:flex;position:absolute}#topbar>*{pointer-events:auto}#topbar button{background:#101c2cf0;min-height:42px;font-weight:700}#zoomLbl{white-space:nowrap;background:#101c2cf0;border:1px solid #3a5578;border-radius:9px;padding:9px;font-weight:700}#panel.hidden{display:none}.closeBtn{color:#fff;background:#7f1d1d;border-color:#e05252;border-radius:12px;flex:none;min-width:56px;min-height:56px;font-size:20px;font-weight:800}.panelHead{z-index:30;background:#162233;border-bottom:1px solid #3a5578;align-items:center;gap:8px;padding:8px 0;display:flex;position:sticky;top:0}h2{align-items:center;gap:8px;display:flex}h2 .closeBtn{min-width:52px;min-height:52px;margin-inline-start:auto}#settingsDrawer .closeBtn,#kb .closeBtn{z-index:31;position:sticky;top:0}details summary{align-items:center;gap:8px;display:flex}details summary .closeBtn{min-width:52px;min-height:52px;margin-inline-start:auto}#settingsDrawer{top:calc(56px + env(safe-area-inset-top));z-index:40;background:#162233;border:1px solid #3a5578;border-radius:14px;width:min(340px,100% - 16px);max-height:calc(100% - 64px);padding:12px;display:none;position:absolute;inset-inline-start:calc(8px + env(safe-area-inset-left));overflow:auto;box-shadow:0 8px 30px #00000073}#settingsDrawer.open{display:block}.setcol{flex-direction:column;gap:4px;display:flex}.setcol h3{margin:10px 0 2px;font-size:15px}#kb{inset-inline:0;z-index:50;padding:8px;padding-bottom:calc(8px + env(safe-area-inset-bottom));background:#101c2c;max-height:72%;display:none;position:absolute;bottom:0;overflow:auto}#kb.open{display:block}.kbrow{gap:10px;margin-bottom:10px;display:grid}.kbrow button{min-height:40px;margin:0;font-size:18px}.librow{border:1px solid #2c425f;border-radius:9px;margin:5px 0;padding:7px}#panel{z-index:35;top:0;bottom:0;width:min(320px,42%);padding:calc(10px + env(safe-area-inset-top)) 10px calc(10px + env(safe-area-inset-bottom));background:#162233;font-size:14px;position:absolute;inset-inline-end:0;overflow:auto;box-shadow:0 0 30px #00000073}h2{margin:12px 0 6px;font-size:16px}button,input,select{color:#fff;background:#22344d;border:1px solid #3a5578;border-radius:9px;margin:2px;padding:9px;font-size:15px}input[type=number]{width:72px}input[type=text]{width:130px}input[type=color]{width:52px;height:42px;padding:2px}button.on{background:#1c6dd9;border-color:#7db8ff}button:disabled{opacity:.45}.tools{grid-template-columns:1fr 1fr;gap:5px;display:grid}.tools button{min-height:52px;margin:0;font-weight:700}.row{flex-wrap:wrap;align-items:center;gap:3px;display:flex}#out,#advice,#advisorOut,#engList{white-space:pre-wrap;background:#0b1220;border-radius:8px;min-height:52px;padding:8px;line-height:1.5}.big{min-height:50px;font-weight:700}.finding{background:#101c2c;border:1px solid #3a5578;border-radius:10px;margin:8px 0;padding:8px}.finding.critical{border-color:#e05252}.finding.warning{border-color:#e0a832}.solution{white-space:pre-wrap;border-top:1px solid #2c425f;padding:7px 0;line-height:1.5}.disc{color:#ffd9a0;background:#3a2a12;border-radius:8px;padding:8px;line-height:1.5}.finish{background:#166534}.danger{background:#7f1d1d}details{margin-top:10px}summary{cursor:pointer;padding:6px 0;font-weight:700}label{align-items:center;gap:4px;display:inline-flex}</style>  <script type="module" crossorigin src="./assets/index-BYeX7_lG.js"></script>
+</head><body>
+<div id="rotator">
+<div id="warn">אתה המתכנן והבונה · מגרש 200×200 מ׳ · הרחבה שמור עד 300×200 · שום דבר לא נבנה אוטומטית</div>
+<div id="topbar"><button id="menuBtn">☰ תפריט</button><button id="settingsBtn">⚙ הגדרות</button>
+<button id="eventsBtn">אירועים ובדיקה</button><button id="alignBtn">⟳ מרכוז למגרש</button><span style="flex:1"></span><span id="zoomLbl"></span><span id="verLbl" style="background:rgba(16,28,44,.94);border:1px solid #3a5578;border-radius:9px;padding:9px;font-weight:700;white-space:nowrap">גרסה 1</span></div>
+<button id="updateBtn" hidden style="position:absolute;z-index:60;top:calc(56px + env(safe-area-inset-top));inset-inline-start:50%;transform:translateX(50%);min-height:52px;padding:10px 18px;font-weight:800;background:#166534;border:2px solid #4ade80;color:#fff;border-radius:12px">סיימתי, אפשר לעדכן</button>
+<div id="settingsDrawer"><div class="row"><b style="flex:1">⚙ הגדרות ואירועים</b><button id="settingsClose" class="closeBtn" aria-label="סגירת הגדרות">✕</button></div>
+<div class="setcol" id="settingsCol">
+<h3>יחידות</h3><div class="row" id="setUnits"></div>
+<h3>הצמדה לרשת</h3><div class="row"><button id="snapOff">כבוי</button><button id="snapOn">חצי מטר</button></div>
+<h3>צירי רצפה</h3><div class="row"><button id="axesOff">כבוי</button><button id="axesOn">עדינים</button></div>
+<h3>גיבוי אוטומטי</h3><div class="row"><button id="autoBkOn">פעיל</button><button id="autoBkOff">כבוי</button></div>
+<div>רק אם השתנה משהו, לא באמצע שחזור, לא יותר מפעם ב־10 דקות. נשמרים 3 גיבויים מקומיים.</div>
+<h3>גיבוי ושחזור</h3><div class="row"><button id="bkNow" class="big">צור גיבוי מלא עכשיו</button></div>
+<div id="bkList">אין גיבויים עדיין.</div>
+<h3>אירועים ובדיקה</h3>
+<div class="row"><button data-sev="info" class="sevBtn">מידע</button><button data-sev="warning" class="sevBtn">אזהרה</button><button data-sev="critical" class="sevBtn">תקלה</button></div>
+<div class="row"><input id="evDesc" type="text" placeholder="לחץ כאן למקלדת לרוחב" readonly style="flex:1"></div>
+<div class="row"><button id="evCreate" class="big finish">צור אירוע בדיקה</button></div>
+<div id="evList">אין אירועים עדיין.</div>
+<h3>ייבוא/ייצוא</h3>
+<div class="row"><button id="exp2">ייצוא JSON</button><button id="impB2">ייבוא JSON</button></div>
+<div>עדכון האפליקציה, אם יתווסף בעתיד, יהיה רק בלחיצתך וכפתור העדכון מחוץ להגדרות.</div>
+</div></div>
+<div id="kb"><div class="row"><b style="flex:1" id="kbTitle">תיאור אירוע</b>
+<button id="evCreateKb" class="big finish">צור אירוע בדיקה</button><button id="kbClose" class="closeBtn" aria-label="סגירת מקלדת">✕</button></div><div id="kbRows"></div></div>
+<div id="app"><canvas id="view"></canvas><aside id="panel" class="hidden">
+<div class="panelHead"><b style="flex:1">תפריט</b><button id="panelClose" class="closeBtn" aria-label="סגירת תפריט">✕ סגירה</button></div>
+<h2>כלי בנייה</h2>
+<div class="tools" id="tools"></div>
+<div class="row"><button id="undo" class="big">↩ ביטול</button><button id="redo" class="big">↪ חזרה</button>
+<label><input id="snap" type="checkbox" checked style="width:auto"> הצמדה לחצי מטר</label></div>
+
+<h2>🏭 אולם פתוח וחדרים — בלי הגבלות</h2>
+<div>אתה בונה בעצמך: אולם פתוח, מחיצות בכל מקום, חדרים, דלתות, הרחבה, העברת ציוד וקומות. היועצים בודקים ומציעים בלבד.</div>
+<div class="row"><span>אולם אורך/רוחב/גובה מ׳:</span><input id="hallW" type="number" value="60" min="4" step="1">
+<input id="hallD" type="number" value="36" min="4" step="1"><input id="hallH" type="number" value="8" min="2.5" step="0.5"></div>
+<div class="row"><span>גג:</span><select id="hallRoof"><option value="transparent">שקוף</option>
+<option value="hidden">מוסתר</option><option value="solid">מלא</option></select>
+<span>מרווח עמודים מ׳ (0=פינות בלבד):</span><input id="hallCol" type="number" value="12" min="0" step="1"></div>
+<div class="row"><button id="hallCreate" class="big finish">＋ צור אולם במרכז המגרש</button></div>
+<div>או בחר כלי „אולם” ולחץ שתי פינות נגדיות על הקרקע.</div>
+<div class="row"><span>מחיצה גובה/עובי מ׳:</span><input id="partH" type="number" value="3" min="0.5" step="0.5">
+<input id="partT" type="number" value="0.12" min="0.05" step="0.01">
+<select id="partMode"><option value="line">קו (2 לחיצות)</option><option value="rect">מלבן מחיצות</option></select></div>
+<div class="row"><span>חדר אורך/רוחב/גובה מ׳:</span><input id="roomW" type="number" value="14" min="1" step="0.5">
+<input id="roomD" type="number" value="12" min="1" step="0.5"><input id="roomH" type="number" value="3" min="2" step="0.5">
+<button id="roomCreate" class="big finish">＋ צור חדר</button></div>
+<div class="row"><span>פתח:</span><select id="opKind"><option value="door">דלת רגילה</option>
+<option value="wide-door">דלת רחבה לציוד</option><option value="passage">מעבר פתוח</option>
+<option value="roller-gate">שער גלילה</option></select>
+<span>רוחב/גובה (0=ברירת מחדל):</span><input id="opW" type="number" value="0" min="0" step="0.1">
+<input id="opH" type="number" value="0" min="0" step="0.1"></div>
+<div>בחר כלי „דלת־מעבר” ולחץ על קיר, מחיצה, חדר או קיר אולם — הפתח נחתך באמת בקיר.</div>
+<div class="row"><span>מפלס גובה מ׳:</span><input id="mezzH" type="number" value="4" min="2" step="0.5">
+<span>אורך/רוחב:</span><input id="mezzW" type="number" value="20" min="2" step="1">
+<input id="mezzD" type="number" value="12" min="2" step="1">
+<button id="mezzCreate" class="big finish">＋ צור מפלס</button></div>
+<div id="expandInfo"></div>
+<div class="row"><button id="expandConfirm" class="big finish" style="display:none">✓ אשר הרחבת חדר</button>
+<button id="expandCancel" class="big danger" style="display:none">✕ בטל הרחבה</button></div>
+<div>כלי „הרחבה”: לחץ על חדר וגרור את הקיר. הגודל הישן מקווקו באדום, עם שטח לפני/אחרי, ואישור/ביטול.</div>
+<h2>קטלוג כלי בנייה גנריים</h2><div>אלה כלי בנייה כלליים לעריכה שלך. הרכיבים האמיתיים (יצרן ודגם) נמצאים בספרייה למטה.</div>
+<div class="row"><span>קטגוריה:</span><select id="catCategory">
+<option value="earthworks">קרקע ועבודות עפר</option><option value="structure">שלד ומבנה</option>
+<option value="outdoor">תשתיות חוץ</option><option value="infrastructure">תשתיות</option><option value="equipment">ציוד ומכונות</option></select></div>
+<div class="row"><span>רכיב:</span><select id="catItem"></select></div>
+<div>בחר רכיב, עבור לכלי "רכיב מהקטלוג" והצב בעצמך. מידות, חיבורים ומאפיינים ניתנים לעריכה אחרי ההצבה.</div>
+<div class="row"><span>חיפוש רכיב:</span><input id="catSearch" type="text" placeholder="מיכל, רובוט, שסתום..." style="flex:1"></div>
+<h2>📚 ספריית רכיבים אמיתיים ושלי</h2>
+<div>רכיב אמיתי = יצרן ודגם אמיתיים, מידות ומאפיינים מדף נתונים, עם אתר מקור ורישיון. ההצבה במפעל ידנית שלך בלבד.</div>
+<div class="row"><span>חיפוש:</span><input id="libSearch" type="text" placeholder="שם / יצרן / דגם" style="flex:1"></div>
+<div class="row"><span>קטגוריה:</span><select id="libCategory" style="flex:1">
+<option value="all">הכול</option><option value="outdoor">תשתיות חוץ</option><option value="infrastructure">תשתיות</option>
+<option value="equipment">ציוד ומכונות</option><option value="structure">שלד ומבנה</option><option value="earthworks">קרקע ועבודות עפר</option></select></div>
+<div class="row"><span>יצרן:</span><select id="libMaker" style="flex:1"><option value="all">כל היצרנים</option></select></div>
+<div id="libList">הספרייה ריקה. בנה רכיב חדש או ייבא קובץ.</div>
+<h2>🌐 מקורות ייבוא — אתרים ומפרטים</h2>
+<div>כל אתרי הייבוא לתשתיות חוץ שמורים כאן, בגיבוי ובייצוא. אתה מוריד ידנית מהאתר ומייבא את הקובץ. נשמרים קישורים, עובדות ומפרטים שלך — לא תוכן האתרים.</div>
+<div class="row"><span>חיפוש:</span><input id="srcSearch" type="text" placeholder="אתר / יצרן / דגם" style="flex:1"></div>
+<div class="row"><span>מערכת:</span><select id="srcSystem" style="flex:1">
+<option value="all">כל המערכות</option><option value="sewage">ביוב</option><option value="drainage">ניקוז</option>
+<option value="water">מים</option><option value="electric">חשמל</option><option value="roads">כבישים</option>
+<option value="crossings">מעברים</option><option value="lighting">תאורה</option><option value="general">כללי</option></select></div>
+<div id="srcList"></div>
+<h3>הוספה / עריכה של מקור משלי</h3>
+<div class="row"><span>שם אתר:</span><input id="srcName" type="text" style="flex:1">
+<span>קישור:</span><input id="srcUrl" type="text" placeholder="https://..." style="flex:1"></div>
+<div class="row" id="srcSystems">
+<label><input type="checkbox" value="sewage"> ביוב</label><label><input type="checkbox" value="drainage"> ניקוז</label>
+<label><input type="checkbox" value="water"> מים</label><label><input type="checkbox" value="electric"> חשמל</label>
+<label><input type="checkbox" value="roads"> כבישים</label><label><input type="checkbox" value="crossings"> מעברים</label>
+<label><input type="checkbox" value="lighting"> תאורה</label>
+<label><input type="checkbox" value="general"> כללי</label></div>
+<div class="row"><span>מה מייבאים:</span><input id="srcWhat" type="text" style="flex:1">
+<span>פורמטים:</span><input id="srcFormats" type="text" style="flex:1"></div>
+<div class="row"><span>חשבון/תשלום:</span><input id="srcAccount" type="text" style="flex:1">
+<span>תנאי שימוש:</span><input id="srcTerms" type="text" style="flex:1"></div>
+<div class="row"><button id="srcSave" class="big finish">💾 שמור מקור</button>
+<button id="srcNew" class="big">מקור חדש ריק</button></div>
+<h3>מפרט רכיב למקור</h3>
+<div class="row"><span>מקור:</span><select id="specSource" style="flex:1"></select></div>
+<div class="row"><span>יצרן:</span><input id="specMaker" type="text" style="flex:1">
+<span>דגם:</span><input id="specModel" type="text" style="flex:1"></div>
+<div class="row"><span>מידות:</span><input id="specDims" type="text" style="flex:1">
+<span>קוטר:</span><input id="specDiameter" type="text" style="flex:1"></div>
+<div class="row"><span>לחץ:</span><input id="specPressure" type="text" style="flex:1">
+<span>משקל:</span><input id="specMass" type="text" style="flex:1"></div>
+<div class="row"><span>חיבורים:</span><input id="specConn" type="text" style="flex:1">
+<span>קובץ שהורד:</span><input id="specFile" type="text" placeholder="שם הקובץ שיובא" style="flex:1"></div>
+<div class="row"><button id="specSave" class="big finish">💾 שמור מפרט</button></div>
+<div id="srcOut"></div>
+<h2>🧱 בונה רכיב חדש</h2>
+<div class="row"><span>שם:</span><input id="cbName" type="text" placeholder="שם הרכיב" style="flex:1">
+<select id="cbCategory"><option value="equipment">ציוד ומכונות</option><option value="outdoor">תשתיות חוץ</option><option value="infrastructure">תשתיות</option>
+<option value="structure">שלד ומבנה</option><option value="earthworks">קרקע ועבודות עפר</option></select></div>
+<div id="cbParts"></div>
+<div class="row"><select id="cbShape"><option value="box">תיבה</option><option value="cylinder">גליל</option>
+<option value="sphere">כדור</option><option value="cone">חרוט</option><option value="pipe">צינור</option></select>
+<button id="cbAddPart" class="big">＋ הוסף חלק</button><button id="cbPreview" class="big">👁 תצוגת רכיב</button></div>
+<div id="cbPorts"></div>
+<div class="row"><button id="cbAddPort" class="big">＋ הוסף חיבור</button></div>
+<div class="row"><span>חומר:</span><input id="cbMaterial" type="text" placeholder="אופציונלי">
+<span>מסה ק״ג:</span><input id="cbMass" type="number" min="0"><span>הספק kW:</span><input id="cbPower" type="number" min="0">
+<span>לחץ bar:</span><input id="cbPressure" type="number" min="0"></div>
+<div class="row"><button id="cbSave" class="big finish">💾 שמור רכיב בספרייה</button>
+<button id="cbNew" class="big">רכיב חדש ריק</button></div>
+<h2>⬇ ייבוא רכיב / מודל</h2>
+<div>JSON של רכיב, או מודל STL / OBJ / GLB. STEP נרשם כקובץ מקור מצורף בלבד (המרה לשלב הבא). בלי שירות בתשלום ובלי הורדה אוטומטית.</div>
+<div class="row"><span>שם:</span><input id="impName" type="text" placeholder="שם חופשי" style="flex:1">
+<select id="impCategory"><option value="equipment">ציוד ומכונות</option><option value="outdoor">תשתיות חוץ</option><option value="infrastructure">תשתיות</option>
+<option value="structure">שלד ומבנה</option><option value="earthworks">קרקע ועבודות עפר</option></select></div>
+<div class="row"><span>יחידות מודל:</span><select id="impUnit"><option value="m">מטר</option><option value="cm">ס״מ</option>
+<option value="mm">מ״מ</option><option value="inch">אינץ׳</option></select>
+<span>קנה מידה:</span><input id="impScale" type="number" value="1" step="0.1" min="0.01"></div>
+<div class="row"><span>מוצא X/Y/Z:</span><input id="impOx" type="number" value="0" step="0.5">
+<input id="impOy" type="number" value="0" step="0.5"><input id="impOz" type="number" value="0" step="0.5"></div>
+<div class="row"><span>מקור:</span><input id="impSource" type="text" placeholder="מאיפה הקובץ">
+<span>רישיון:</span><input id="impLicense" type="text" placeholder="רישיון שימוש"></div>
+<div class="row"><span>יצרן:</span><input id="impMaker" type="text" placeholder="יצרן (אם ידוע)">
+<span>דגם:</span><input id="impModel" type="text" placeholder="דגם (אם ידוע)"></div>
+<div class="row"><button id="impFileBtn" class="big finish">בחר קובץ לייבוא</button>
+<input id="impFile" type="file" accept=".json,.stl,.obj,.glb,.step,.stp" hidden></div>
+<div id="impOut"></div>
+<h2>הגדרות לכלי</h2>
+<div class="row"><span>שם:</span><input id="objName" type="text" placeholder="שם חופשי">
+<span>צבע:</span><input id="objColor" type="color" value="#3b82f6"></div>
+<div class="row"><span>סוג שטח:</span><select id="areaType"></select>
+<span>צורת שרטוט:</span><select id="shapeMode"><option value="rect">מלבן (2 לחיצות)</option><option value="poly">פוליגון (נקודות)</option></select></div>
+<div class="row"><span>רוחב כביש מ׳:</span><input id="roadWidth" type="number" value="6" min="1" step="0.5">
+<span>גובה מבנה/ציוד מ׳:</span><input id="objHeight" type="number" value="6" min="0.2" step="0.5"></div>
+<div class="row"><span>גובה מפלס מ׳:</span><input id="elevation" type="number" value="0.5" step="0.1">
+<span>ציוד:</span><select id="equipShape"><option value="box">תיבה</option><option value="cylinder">גליל</option></select></div>
+<div class="row"><span>רוחב ציוד מ׳:</span><input id="equipW" type="number" value="4" min="0.2" step="0.5">
+<span>עומק מ׳:</span><input id="equipD" type="number" value="3" min="0.2" step="0.5"></div>
+<div class="row"><button id="finish" class="big finish">✓ סיים שרטוט</button><button id="cancelDraw" class="big danger">✕ בטל שרטוט</button></div>
+<div id="out">בחר כלי ולחץ על הקרקע. גרירה על שטח ריק מסובבת מצלמה, צביטה מקרבת.</div>
+<h2>האובייקט הנבחר</h2><div id="selected">לא נבחר אובייקט. בכלי בחירה לחץ על אובייקט, וגרור אותו על הקרקע.</div>
+<h2>שכבות</h2><div id="layers"></div>
+<h2>🧭 צוות יועצים</h2>
+<div class="row"><span>יועץ:</span><select id="advTeam" style="flex:1"></select></div>
+<div class="disc">היועץ ממליץ, בודק ומכין תוכנית שינוי בלבד. הוא לא משנה ולא בונה דבר ללא הוראה מפורשת שלך. תכנון סימולטיבי אינו תחליף לאישור מהנדס מוסמך לפני ביצוע בנייה פיזית אמיתית.</div>
+<div class="row"><span>היקף:</span><select id="advScope"><option value="all">כל המפעל</option><option value="selected">הרכיב הנבחר</option></select>
+<span>תחום:</span><select id="advDomain"><option value="all">כל התחומים</option></select></div>
+<div class="row"><button id="advCheck" class="big finish">🔍 בדוק את התכנון שלי</button>
+<button id="advExplain" class="big">📖 הסבר את התחום</button></div>
+<div class="row"><button id="advSelected" class="big">ייעוץ על הנבחר בתלת־ממד</button>
+<button id="ghostClear" class="big danger">נקה תצוגה מקדימה</button></div>
+<div id="advisorOut">בחר רכיב בתלת־ממד או בדוק את כל המפעל. לכל בעיה תקבל 2–3 פתרונות עם השוואה, צעדים לביצוע עצמי ותצוגת 3D מקדימה (ghost) לפני כל ביצוע.</div>
+<h2>מילון מושגים פשוט</h2>
+<div class="row"><select id="glossTerm"></select><button id="glossBtn" class="big">הסבר פשוט</button></div>
+<div id="advice">בחר מושג ולחץ הסבר פשוט.</div>
+<h2>🗂 תיק הנדסי של המפעל</h2>
+<div class="row"><input id="engNote" type="text" placeholder="הערת החלטה שלך" style="flex:1">
+<button id="engAdd" class="big">＋ רשום החלטה</button></div>
+<div class="row"><button id="engMd">ייצוא תיק Markdown</button><button id="engJson">ייצוא תיק JSON</button></div>
+<div id="engList">אין רישומים עדיין.</div>
+<details><summary>שטח, יחידות וטופוגרפיה</summary>
+<div class="row" id="units"></div><div id="binfo" style="white-space:pre-wrap"></div>
+<div id="verts"></div>
+<div class="row"><button id="addV">＋ קודקוד גבול</button><label><input id="showExp" type="checkbox" checked style="width:auto"> הצג הרחבה</label></div>
+<div id="ginfo"></div>
+<div class="row"><span>נקודת רשת:</span><input id="gi" type="number" value="0" min="0"><span>גובה מ׳:</span><input id="gz" type="number" step="0.1" value="0"><button id="setZ">קבע גובה קרקע</button></div>
+</details>
+<h2>שמירה וקובץ</h2>
+<div class="row"><button id="exp">ייצוא JSON</button>
+<label><button id="impB">ייבוא</button><input id="imp" type="file" accept=".json" hidden></label>
+<button id="reset" class="danger">איפוס הכול</button></div>
+<div>שמירה מקומית אוטומטית פעילה.</div>
+</aside></div></div>
+<script>
+(function(){var CUR=1,btn=document.getElementById('updateBtn'),reg=null;
+function show(){btn.hidden=false}
+function check(){fetch('./version.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(v){if(v&&+v.version>CUR)show()}).catch(function(){})}
+if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js').then(function(r){reg=r;
+ if(r.waiting&&navigator.serviceWorker.controller)show();
+ r.addEventListener('updatefound',function(){var w=r.installing;if(w)w.addEventListener('statechange',function(){if(w.state==='installed'&&navigator.serviceWorker.controller)show()})});
+}).catch(function(){});
+var reloading=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(!reloading){reloading=true;location.reload()}});}
+btn.onclick=function(){btn.disabled=true;btn.textContent='מעדכן…';
+ if(reg){reg.update().then(function(){if(reg.waiting)reg.waiting.postMessage({type:'SKIP_WAITING'});else location.reload()}).catch(function(){location.reload()})}
+ else location.reload();};
+check();setInterval(check,15000);addEventListener('focus',check);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)check()});
+})();
+</script></body></html>
