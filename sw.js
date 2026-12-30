@@ -1,4 +1,4 @@
-const VERSION=9,STAMP='2026-12-30-pwa-9',CACHE='live-factory-new-'+STAMP;
+const VERSION=10,STAMP='2026-12-30-pwa-10',CACHE='live-factory-new-'+STAMP;
 const CORE=['./','./index.html','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
