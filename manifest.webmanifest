@@ -1,20 +1,20 @@
 {
- "name": "המפעל החי החדש",
- "short_name": "מפעל חי חדש",
- "lang": "he",
- "dir": "rtl",
- "display": "standalone",
- "orientation": "landscape",
- "background_color": "#0e1622",
- "theme_color": "#0e1622",
- "start_url": ".",
- "scope": ".",
- "icons": [
-  {
-   "src": "icon-512.png",
-   "sizes": "512x512",
-   "type": "image/png",
-   "purpose": "any maskable"
-  }
- ]
+  "name": "המפעל החי החדש",
+  "short_name": "מפעל חי חדש",
+  "lang": "he",
+  "dir": "rtl",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0e1622",
+  "theme_color": "#0e1622",
+  "start_url": ".",
+  "scope": ".",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }
